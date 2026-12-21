@@ -2,7 +2,7 @@
 
 Hey, I'm Katzy! 🎮
 
-I create and share Cheat Engine tables for players who enjoy tinkering with their games.
+I make [FrameTwins](https://github.com/Katzine/frametwins), a duplicate video finder for Windows, and share Cheat Engine tables.
 
 If a table has made your time in-game more fun, you're welcome to leave a tip. Every bit of support is appreciated, and tipping is always optional.
 
