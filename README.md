@@ -2,10 +2,10 @@
 
 Hey, I'm Katzy! 🎮
 
-I make [FrameTwins](https://github.com/Katzine/frametwins), a duplicate video finder for Windows, and share Cheat Engine tables.
+I make and share Cheat Engine tables and apps.
 
-If a table has made your time in-game more fun, you're welcome to leave a tip. Every bit of support is appreciated, and tipping is always optional.
+If you find my work useful, you're welcome to leave a tip. Tips are always optional and always appreciated.
 
-Thanks for stopping by and supporting what I make. Happy gaming!
+Thanks for stopping by!
 
-[Find my tables on Ko-fi](https://ko-fi.com/katzy) · [Open Cheat Tables profile](https://opencheattables.com/memberlist.php?mode=viewprofile&u=7894)
+[Find my work on Ko-fi](https://ko-fi.com/katzy) · [Open Cheat Tables profile](https://opencheattables.com/memberlist.php?mode=viewprofile&u=7894)
